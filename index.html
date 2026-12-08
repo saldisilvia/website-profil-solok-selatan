@@ -1,0 +1,623 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profil Solok Selatan - Dinas Perpustakaan dan Kearsipan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7f5;
+            color: #26352e;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 100%;
+            margin: auto;
+        }
+
+        /* NAVIGASI */
+        .Navigasi {
+            background: #174b37;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 16px;
+            gap: 8px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .Navigasi a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .Navigasi a:hover {
+            background: #d5a94e;
+            color: #173b2d;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 480px;
+            background:
+            linear-gradient(rgba(0,40,25,.65), rgba(0,40,25,.65)),
+            url("images/kebun-teh.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 5px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            font-size: 17px;
+        }
+
+        .tombol {
+            display: inline-block;
+            background: #d5a94e;
+            color: #173b2d;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .tombol:hover {
+            background: white;
+        }
+
+        /* KONTEN */
+        main {
+            max-width: 1150px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section {
+            padding: 35px 0;
+            scroll-margin-top: 75px;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #17543a;
+            margin-bottom: 20px;
+            font-size: 27px;
+        }
+
+        .garis {
+            width: 75px;
+            height: 4px;
+            background: #d5a94e;
+            margin: -10px auto 25px;
+        }
+
+        .teks {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        /* KARTU */
+        .galeri {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+            margin-top: 25px;
+        }
+
+        .kartu {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,.10);
+            transition: .3s;
+        }
+
+        .kartu:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px rgba(0,0,0,.16);
+        }
+
+        .kartu img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .isi-kartu {
+            padding: 18px;
+        }
+
+        .isi-kartu h3 {
+            color: #17543a;
+            margin-top: 0;
+        }
+
+        /* INFORMASI */
+        .informasi {
+            background: #e6efe9;
+            padding: 35px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .informasi h3 {
+            color: #17543a;
+        }
+
+        .informasi li {
+            margin-bottom: 8px;
+        }
+
+        /* BERITA */
+        .berita {
+            background: white;
+            padding: 22px;
+            border-left: 5px solid #d5a94e;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #174b37;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #f4d68d;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .Navigasi {
+                position: relative;
+            }
+
+            .Navigasi a {
+                font-size: 13px;
+            }
+
+            main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- NAVIGASI -->
+    <nav class="Navigasi">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil Daerah</a>
+        <a href="#budaya">Budaya</a>
+        <a href="#wisata">Pariwisata</a>
+        <a href="#potensi">Potensi Daerah</a>
+        <a href="#pelayanan">Pelayanan Publik</a>
+        <a href="#berita">Berita</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <!-- BERANDA -->
+    <header class="hero" id="beranda">
+
+        <h1>SELAMAT DATANG DI SOLOK SELATAN</h1>
+
+        <p>
+            Mengenal lebih dekat sejarah, budaya, pariwisata,
+            potensi daerah, dan berbagai informasi Kabupaten
+            Solok Selatan, Sumatera Barat.
+        </p>
+
+        <a href="#profil" class="tombol">
+            Jelajahi Informasi
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- PROFIL DAERAH -->
+        <section id="profil">
+
+            <h2>Profil Kabupaten Solok Selatan</h2>
+            <div class="garis"></div>
+
+            <p class="teks">
+                Kabupaten Solok Selatan merupakan salah satu
+                kabupaten di Provinsi Sumatera Barat. Daerah ini
+                memiliki kekayaan alam, budaya, adat istiadat,
+                serta potensi pembangunan yang menjadi identitas
+                masyarakatnya.
+            </p>
+
+            <div class="informasi">
+
+                <h3>Informasi Umum Daerah</h3>
+
+                <ul>
+                    <li>Provinsi: Sumatera Barat</li>
+                    <li>Ibu kota: Padang Aro</li>
+                    <li>Pembentukan: Undang-Undang Nomor 38 Tahun 2003</li>
+                    <li>Peresmian: 7 Januari 2004</li>
+                    <li>Karakteristik: Pegunungan, perbukitan,
+                    perkebunan, dan kawasan budaya.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- SEJARAH -->
+        <section>
+
+            <h2>Sejarah Solok Selatan</h2>
+            <div class="garis"></div>
+
+            <p>
+                Kabupaten Solok Selatan terbentuk melalui
+                pemekaran wilayah Kabupaten Solok berdasarkan
+                Undang-Undang Nomor 38 Tahun 2003. Kabupaten ini
+                diresmikan pada tanggal 7 Januari 2004.
+                Pembentukan daerah ini merupakan bagian dari
+                upaya meningkatkan penyelenggaraan pemerintahan
+                dan pelayanan kepada masyarakat.
+            </p>
+
+            <p>
+                Seiring perkembangannya, Solok Selatan terus
+                mengembangkan pembangunan daerah dengan tetap
+                menjaga nilai-nilai adat dan budaya Minangkabau.
+            </p>
+
+        </section>
+
+        <!-- BUDAYA -->
+        <section id="budaya">
+
+            <h2>Budaya dan Adat Istiadat</h2>
+            <div class="garis"></div>
+
+            <p class="teks">
+                Solok Selatan memiliki kekayaan budaya
+                Minangkabau yang masih dijaga oleh masyarakat.
+                Tradisi adat menjadi bagian penting dalam
+                kehidupan sosial dan identitas daerah.
+            </p>
+
+            <div class="galeri">
+
+                <div class="kartu">
+                    <img src="images/rumah-gadang.png"
+                    alt="Rumah Gadang Solok Selatan">
+
+                    <div class="isi-kartu">
+                        <h3>Rumah Gadang</h3>
+                        <p>
+                            Rumah adat Minangkabau dengan bentuk
+                            atap bergonjong yang menjadi simbol
+                            identitas dan kebudayaan masyarakat.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <img src="images/batombe.png"
+                    alt="Tradisi Batombe">
+
+                    <div class="isi-kartu">
+                        <h3>Tradisi Batombe</h3>
+                        <p>
+                            Salah satu tradisi seni tutur
+                            masyarakat Abai di Kabupaten
+                            Solok Selatan yang memiliki
+                            nilai budaya.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <img src="images/adat-minang.png"
+                    alt="Adat Minangkabau">
+
+                    <div class="isi-kartu">
+                        <h3>Adat Minangkabau</h3>
+                        <p>
+                            Nilai adat dan tradisi yang
+                            diwariskan secara turun-temurun
+                            dalam kehidupan masyarakat.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PARIWISATA -->
+        <section id="wisata">
+
+            <h2>Pariwisata Solok Selatan</h2>
+            <div class="garis"></div>
+
+            <p class="teks">
+                Keindahan alam dan kekayaan budaya menjadikan
+                Kabupaten Solok Selatan memiliki berbagai
+                destinasi wisata yang menarik untuk dikenal.
+            </p>
+
+            <div class="galeri">
+
+                <div class="kartu">
+                    <img src="images/kebun-teh.png"
+                    alt="Kebun Teh Liki">
+
+                    <div class="isi-kartu">
+                        <h3>Kebun Teh Liki</h3>
+                        <p>
+                            Kawasan perkebunan teh dengan
+                            panorama perbukitan hijau dan
+                            udara pegunungan yang sejuk.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <img src="images/seribu-rumah-gadang.png"
+                    alt="Saribu Rumah Gadang">
+
+                    <div class="isi-kartu">
+                        <h3>Saribu Rumah Gadang</h3>
+                        <p>
+                            Kawasan wisata budaya yang
+                            memperlihatkan keunikan arsitektur
+                            rumah adat Minangkabau.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <img src="images/air-terjun.png"
+                    alt="Air Terjun Tansi Ampek">
+
+                    <div class="isi-kartu">
+                        <h3>Air Terjun Tansi Ampek</h3>
+                        <p>
+                            Destinasi wisata alam yang
+                            menawarkan pemandangan air terjun
+                            dan lingkungan yang asri.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- POTENSI DAERAH -->
+        <section id="potensi">
+
+            <h2>Potensi Daerah</h2>
+            <div class="garis"></div>
+
+            <div class="galeri">
+
+                <div class="kartu">
+                    <div class="isi-kartu">
+                        <h3>Pertanian</h3>
+                        <p>
+                            Sektor pertanian menjadi salah satu
+                            bagian penting dalam mendukung
+                            perekonomian masyarakat.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <div class="isi-kartu">
+                        <h3>Perkebunan</h3>
+                        <p>
+                            Potensi perkebunan seperti teh
+                            dan berbagai komoditas pertanian
+                            mendukung kegiatan ekonomi daerah.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <div class="isi-kartu">
+                        <h3>Ekonomi Kreatif</h3>
+                        <p>
+                            Kerajinan, kuliner khas, dan
+                            produk masyarakat memiliki
+                            peluang untuk dikembangkan.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PELAYANAN PUBLIK -->
+        <section id="pelayanan">
+
+            <h2>Informasi Pelayanan Publik</h2>
+            <div class="garis"></div>
+
+            <p>
+                Pelayanan publik merupakan bentuk kegiatan
+                pemerintah dalam memenuhi kebutuhan informasi
+                dan administrasi masyarakat. Masyarakat dapat
+                memanfaatkan berbagai layanan dan informasi
+                melalui portal resmi pemerintah daerah.
+            </p>
+
+            <div class="informasi">
+
+                <h3>Portal Informasi Pemerintah</h3>
+
+                <p>
+                    Kunjungi portal resmi Pemerintah Kabupaten
+                    Solok Selatan untuk memperoleh informasi
+                    mengenai pemerintahan dan pelayanan daerah.
+                </p>
+
+                <a href="https://home.solselkab.go.id/"
+                target="_blank" class="tombol">
+                    Kunjungi Portal Pemerintah
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- BERITA -->
+        <section id="berita">
+
+            <h2>Berita dan Informasi Daerah</h2>
+            <div class="garis"></div>
+
+            <div class="berita">
+                <h3>Informasi Pemerintahan Daerah</h3>
+                <p>
+                    Ikuti informasi dan perkembangan kegiatan
+                    Pemerintah Kabupaten Solok Selatan.
+                </p>
+
+                <a href="https://home.solselkab.go.id/"
+                target="_blank">
+                    Baca informasi selengkapnya
+                </a>
+            </div>
+
+            <div class="berita">
+                <h3>Informasi Sejarah Kabupaten</h3>
+                <p>
+                    Kenali perjalanan pembentukan dan
+                    perkembangan Kabupaten Solok Selatan.
+                </p>
+
+                <a href="https://diskominfo.solselkab.go.id/halaman/sejarah"
+                target="_blank">
+                    Pelajari sejarah daerah
+                </a>
+            </div>
+
+        </section>
+
+        <!-- GALERI -->
+        <section>
+
+            <h2>Galeri Solok Selatan</h2>
+            <div class="garis"></div>
+
+            <div class="galeri">
+
+                <div class="kartu">
+                    <img src="images/kebun-teh.png"
+                    alt="Pemandangan kebun teh">
+                    <div class="isi-kartu">
+                        <h3>Keindahan Alam</h3>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <img src="images/rumah-gadang.png"
+                    alt="Rumah adat">
+                    <div class="isi-kartu">
+                        <h3>Warisan Budaya</h3>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <img src="images/air-terjun.png"
+                    alt="Air terjun">
+                    <div class="isi-kartu">
+                        <h3>Wisata Alam</h3>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="kontak">
+		<p>
+            Situs Dinas:
+            <a href="https://perpustakaan.solselkab.go.id"
+            target="_blank">
+                perpustakaan.solselkab.go.id
+            </a>
+        </p>
+
+        <p>
+            Portal Pemerintah:
+            <a href="https://home.solselkab.go.id/"
+            target="_blank">
+                home.solselkab.go.id
+            </a>
+        </p>
+
+        <hr>
+
+        <p>
+            © 2026 Website Profil Kabupaten Solok Selatan
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
